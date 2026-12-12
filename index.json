@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-plugin-cut-screen index",
+    "zh": "dsh-plugin-cut-screen 索引源"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-cut-screen",
+      "title": {
+        "en": "Screenshot",
+        "zh": "截图"
+      },
+      "description": {
+        "en": "Adds a WeChat-style screenshot (scissors) button to the composer tool row: capture the screen, drag a region, then copy the crop to the clipboard and attach it to the message.",
+        "zh": "在输入框工具行增加微信式截图（剪刀）按钮：截屏、拖拽框选区域，然后把裁剪结果复制到剪贴板并插入消息输入框。"
+      },
+      "icon": "icon.svg",
+      "author": "YuanweiWu911",
+      "homepage": "https://github.com/YuanweiWu911/dsh-plugin-cut-screen",
+      "repository": {
+        "url": "https://github.com/YuanweiWu911/dsh-plugin-cut-screen"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "screenshot",
+          "clipboard",
+          "截图"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797068315,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1"
+          }
+        }
+      ]
+    }
+  ]
+}

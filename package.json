@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-cut-screen",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "WeChat-style screenshot (scissors) button for the DSH composer: capture, drag a region, copy the crop to the clipboard and attach it to the message.",
+  "license": "MIT",
+  "author": "YuanweiWu911",
+  "homepage": "https://github.com/YuanweiWu911/dsh-plugin-cut-screen#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YuanweiWu911/dsh-plugin-cut-screen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YuanweiWu911/dsh-plugin-cut-screen/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "screenshot",
+    "clipboard",
+    "ui"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./market": "./index.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "index.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

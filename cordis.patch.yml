@@ -1,0 +1,5 @@
+# Install the browser half of the screenshot button.
+# `dsh.client` in package.json declares the injection into the conversation UI.
+- insert:
+    - id: cut-screen
+      name: 'dsh-plugin-cut-screen'

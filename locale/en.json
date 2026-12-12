@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot",
+    "description": "Adds a WeChat-style screenshot (scissors) button to the composer tool row: capture the screen, drag a region, then copy the crop to the clipboard and attach it to the message."
+  }
+}
