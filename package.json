@@ -28,6 +28,10 @@
   "publishConfig": {
     "access": "public"
   },
+  "scripts": {
+    "index": "node tools/build-index.mjs",
+    "prepublishOnly": "node tools/build-index.mjs && node -e \"JSON.parse(require('fs').readFileSync('index.json','utf8'))\""
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
