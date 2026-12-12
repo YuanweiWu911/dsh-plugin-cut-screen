@@ -66,6 +66,12 @@ node tools/build-index.mjs   # 重新生成 index.json
 npm publish                  # 发布到 npm
 ```
 
+注意：`dsh plugin add dsh-plugin-cut-screen` 走 pnpm 的「最小发布时长」规则，**不会**装 24 小时内刚发布的版本；想立刻试自己刚发的版本，请写全版本号：
+
+```powershell
+dsh plugin add dsh-plugin-cut-screen@0.1.0
+```
+
 ## 许可
 
 MIT
